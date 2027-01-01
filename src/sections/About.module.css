@@ -1,0 +1,5 @@
+.about { display: grid; grid-template-columns: 7fr 4fr; gap: var(--s7) var(--column-gap); align-items: center; }
+.about p { font-size: 1.1875rem; }
+.about img { display: block; width: 100%; max-width: 30rem; height: auto; border-radius: 2px; }
+@media (max-width: 820px) { .about { grid-template-columns: 1fr; } .about img { max-width: 300px; } }
+@media (max-width: 480px) { .about img { max-width: none; } }

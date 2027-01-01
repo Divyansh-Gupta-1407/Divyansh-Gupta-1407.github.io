@@ -1,0 +1,14 @@
+.figure { --ground: var(--surface); background: var(--surface); margin-inline: calc(var(--gutter) * -1); padding: 1.75rem var(--gutter) 1.875rem; border-block: 1px solid var(--line); }
+.caption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s4) var(--s6); margin-bottom: var(--s5); }
+.caption p { margin-top: var(--s1); }
+/* One width for both words, so the button does not jump. */
+.caption button { min-width: 6rem; }
+.slider { display: block; width: 100%; height: var(--tap); margin: var(--s2) 0 0; accent-color: var(--committed); }
+.readout { display: grid; grid-template-columns: auto 1fr; gap: var(--s4) var(--s7); margin-top: var(--s3); }
+.readout dl { display: grid; grid-template-columns: repeat(4, 7.5rem); gap: var(--s3) var(--s5); margin: 0; font: 400 var(--t-mono) / 1.55 var(--mono); font-variant-numeric: tabular-nums; }
+.readout dt { color: var(--text-muted); }
+.readout dd { margin: 0; }
+.readout p { min-height: 3.1em; }
+.tall { display: none; }
+@media (max-width: 1100px) { .readout { grid-template-columns: 1fr; } }
+@media (max-width: 820px) { .wide { display: none; } .tall { display: block; } .readout dl { grid-template-columns: 1fr 1fr; } .readout p { min-height: 4.7em; } }

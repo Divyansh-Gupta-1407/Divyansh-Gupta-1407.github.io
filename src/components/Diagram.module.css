@@ -1,0 +1,13 @@
+.drawing { display: block; width: 100%; }
+.drawing text {
+  font: 400 14px var(--mono);
+  /* A halo in the ground colour keeps labels readable where a line passes behind. */
+  paint-order: stroke;
+  stroke: var(--ground, var(--bg));
+  stroke-width: 7px;
+  stroke-linejoin: round;
+}
+.text { fill: var(--text); }
+.muted { fill: var(--text-muted); }
+.committed { fill: var(--committed); }
+.refused { fill: var(--refused); }

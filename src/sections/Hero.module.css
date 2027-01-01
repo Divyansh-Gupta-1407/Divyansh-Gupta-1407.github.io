@@ -1,0 +1,4 @@
+.hero { padding-top: clamp(2rem, 3.5vw, 4rem); }
+.intro { display: flex; justify-content: space-between; align-items: end; gap: var(--s6); margin: var(--s6) 0 clamp(2.5rem, 3.5vw, 4rem); }
+.intro p { font-size: var(--t-intro); line-height: 1.45; max-width: 29em; }
+@media (max-width: 960px) { .intro { display: grid; align-items: start; } }

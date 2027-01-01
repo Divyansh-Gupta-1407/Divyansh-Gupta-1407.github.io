@@ -1,0 +1,50 @@
+/* Design tokens, Direction A "Space-time". Source of truth for Phase 4. */
+:root {
+  color-scheme: dark;
+
+  /* Surfaces and text. Contrast on --bg in brackets. */
+  --bg: #0e1010;
+  --surface: #151818;
+  --text: #f1efe9;        /* 16.6 */
+  --text-muted: #a0a6a2;  /* 7.7 */
+  --line: #2a2f2e;        /* separators only, never the edge of a control */
+  --control: #747d78;     /* 4.5, borders of buttons and inputs */
+
+  /* Meaning. Always paired with a word or shape. */
+  --committed: #5fd6a2;   /* 10.6 */
+  --refused: #f0a36b;     /* 9.2 */
+
+  /* Diagrams */
+  --d-active: var(--text);
+  --d-idle: #7d8580;      /* 5.0 */
+  --d-lane: #39403d;      /* quiet guide, carries no information alone */
+  --d-lease: #5b7f6e;     /* 4.3 */
+
+  /* Type */
+  --sans: "Instrument Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --t-hero: clamp(2.625rem, 6.5vw, 6.125rem);
+  --t-title: clamp(2.375rem, 5vw, 4.5rem);
+  --t-lead: clamp(1.4375rem, 2.1vw, 1.875rem);
+  --t-figure: clamp(1.75rem, 2.8vw, 2.625rem);
+  --t-intro: 1.25rem;
+  --t-body: 1.0625rem;
+  --t-mono: 0.875rem;
+
+  /* Space, 4px base */
+  --s1: 0.25rem; --s2: 0.5rem; --s3: 0.75rem; --s4: 1rem;
+  --s5: 1.5rem;  --s6: 2rem;   --s7: 3rem;    --s8: 4rem;
+  /* Content stops at 90rem; on wider screens the gutter takes the rest. */
+  --gutter: max(clamp(1.25rem, 5.4vw, 5rem), (100vw - 90rem) / 2);
+  --column-gap: clamp(2rem, 6vw, 6rem);
+  --section: clamp(6rem, 11vw, 11rem);
+  --measure: 36em;
+
+  --radius: 4px;
+  --tap: 44px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --press: 160ms;
+  --hover: 150ms;
+}
