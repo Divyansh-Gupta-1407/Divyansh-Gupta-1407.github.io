@@ -2,7 +2,7 @@
 .header nav { display: flex; gap: var(--s5); }
 .header a { display: flex; align-items: center; min-height: var(--tap); color: var(--text-muted); text-decoration: none; transition: color var(--hover) ease; }
 .header .home { gap: var(--s4); color: var(--text); font-weight: 600; }
-.home img { display: block; width: calc(var(--header) - 1.5rem); height: auto; border-radius: var(--radius); }
+.home img { display: block; width: calc(var(--header) - 1.5rem); height: auto; border-radius: 50%; }
 .home span { opacity: 0; transform: translateY(0.5rem); transition: opacity 250ms ease, transform 350ms var(--ease-out); }
 .home .named { opacity: 1; transform: none; }
 @media (hover: hover) { .header a:hover { color: var(--text); } }
