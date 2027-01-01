@@ -41,5 +41,5 @@ test("the late write changes nothing", () => {
 test("key moments are in order and end with success", () => {
   assert.deepEqual(KEY_MOMENTS, KEY_MOMENTS.toSorted((a, b) => a - b));
   assert.equal(momentAt(KEY_MOMENTS.at(-1)!).row.status, "succeeded");
-  assert.ok(KEY_MOMENTS.includes(REST));
+  assert.equal(momentAt(REST).row.status, "succeeded");
 });

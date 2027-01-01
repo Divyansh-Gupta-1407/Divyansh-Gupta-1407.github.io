@@ -1,4 +1,4 @@
-.figure { --ground: var(--surface); background: var(--surface); margin-inline: calc(var(--gutter) * -1); padding: 1.75rem var(--gutter) 1.875rem; border-block: 1px solid var(--line); }
+.figure { margin-top: var(--s8); --ground: var(--surface); background: var(--surface); margin-inline: calc(var(--gutter) * -1); padding: 1.75rem var(--gutter) 1.875rem; border-block: 1px solid var(--line); }
 .caption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s4) var(--s6); margin-bottom: var(--s5); }
 .caption p { margin-top: var(--s1); }
 /* One width for both words, so the button does not jump. */

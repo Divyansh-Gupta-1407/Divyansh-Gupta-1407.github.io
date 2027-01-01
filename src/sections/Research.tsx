@@ -12,11 +12,11 @@ const Authors = ({ names }: { names: string }) => names.split(", ").map((name, i
 export function Research() {
   return (
     <section className="section" id="research">
-      <h2>Research</h2>
+      <h2 data-reveal="">Research</h2>
       <p className={`muted ${styles.intro}`}><Unbroken>Medical image segmentation, with co-authors. My part was the implementation, the technical architecture and the research pipeline.</Unbroken></p>
       <div className={styles.papers}>
         {papers.map(({ title, status, authors, finding, link }) => (
-          <article key={title}>
+          <article key={title} data-reveal="">
             <p className="muted">{status}</p>
             <div className="prose">
               <h3 className="lead"><Unbroken>{title}</Unbroken></h3>

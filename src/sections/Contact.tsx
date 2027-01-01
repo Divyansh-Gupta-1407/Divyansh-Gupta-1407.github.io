@@ -6,7 +6,7 @@ export function Contact() {
   return (
     <footer className={`section ${styles.contact}`} id="contact">
       <h2 className="lead">Get in touch</h2>
-      <a className={styles.email} href={`mailto:${profile.email}`}>{profile.email}</a>
+      <a data-reveal="" className={styles.email} href={`mailto:${profile.email}`}>{profile.email}</a>
       <div className="actions"><ProfileLinks /></div>
     </footer>
   );

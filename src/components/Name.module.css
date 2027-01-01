@@ -1,0 +1,6 @@
+.name { position: relative; margin-left: -0.05em; width: fit-content; font-size: var(--t-name); font-weight: 600; line-height: 1; letter-spacing: -0.045em; cursor: default; }
+.word { white-space: nowrap; }
+.letter { display: inline-block; animation: rise 900ms var(--ease-out) backwards; animation-delay: calc(var(--i) * 35ms + 80ms); }
+@keyframes rise { from { transform: translateY(0.8em); clip-path: inset(-10% -10% 100%); } to { clip-path: inset(-10% -10% -10%); } }
+@media (max-width: 820px) { .name { font-size: var(--t-name-narrow); line-height: 0.95; } .word { display: block; width: fit-content; } }
+@media (prefers-reduced-motion: reduce) { .letter { animation: none; } }

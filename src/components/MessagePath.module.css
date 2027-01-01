@@ -1,2 +1,9 @@
 .narrow { display: none; }
 @media (max-width: 520px) { .wide { display: none; } .narrow { display: block; } }
+/* Each message is sent once the one before it has arrived. */
+.path[data-reveal] { opacity: 1; transform: none; }
+.path[data-reveal="waiting"] .message > * { opacity: 0; }
+.path[data-reveal="shown"] .message > * { animation: appear 300ms ease backwards; animation-delay: calc(var(--i) * 420ms + 560ms); }
+.path[data-reveal="shown"] .message > line { stroke-dasharray: 1; animation: send 420ms var(--ease-out) backwards; animation-delay: calc(var(--i) * 420ms + 300ms); }
+@keyframes appear { from { opacity: 0; } }
+@keyframes send { from { stroke-dashoffset: 1; } }

@@ -21,8 +21,8 @@ export const at = {
   doneB: 60,
 } as const;
 
-/** The moment shown before anyone touches the figure. */
-export const REST: number = at.wakeA;
+/** Before it plays, and without JavaScript, the figure shows the finished story. */
+export const REST: number = END;
 
 /** Stops for Play when the visitor prefers reduced motion. */
 export const KEY_MOMENTS: number[] = [at.claimA, at.renewA, at.freezeA, at.expire, at.sweep, at.claimB, at.wakeA, at.doneB];

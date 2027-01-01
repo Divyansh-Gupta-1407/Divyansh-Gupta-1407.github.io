@@ -5,7 +5,7 @@ My portfolio. React, TypeScript and Vite, prerendered to static HTML and served 
 ```bash
 npm install
 npm run dev        # development server
-npm test           # checks the hero timeline against ForgeFlow's rules
+npm test           # checks the ForgeFlow timeline against ForgeFlow's rules
 npm run typecheck
 npm run build      # writes dist/
 npm run preview    # serves dist/

@@ -11,3 +11,8 @@
 .muted { fill: var(--text-muted); }
 .committed { fill: var(--committed); }
 .refused { fill: var(--refused); }
+.drawing text, .dot { transition: opacity 250ms ease, scale 350ms var(--ease-out); }
+.dot { transform-box: fill-box; transform-origin: center; }
+.hidden { opacity: 0; }
+.dot.hidden { scale: 0; }
+@media (prefers-reduced-motion: reduce) { .drawing text, .dot { transition: none; } }

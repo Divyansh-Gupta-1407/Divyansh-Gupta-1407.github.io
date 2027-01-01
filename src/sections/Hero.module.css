@@ -1,4 +1,8 @@
-.hero { padding-top: clamp(2rem, 3.5vw, 4rem); }
-.intro { display: flex; justify-content: space-between; align-items: end; gap: var(--s6); margin: var(--s6) 0 clamp(2.5rem, 3.5vw, 4rem); }
-.intro p { font-size: var(--t-intro); line-height: 1.45; max-width: 29em; }
+/* Fills the first screen, so the work starts only after a scroll. */
+.hero { display: flex; flex-direction: column; justify-content: center; gap: clamp(2.5rem, 7vh, 5rem); min-height: calc(100vh - var(--header)); min-height: calc(100svh - var(--header)); padding-block: var(--s6) var(--header); overflow: clip; }
+.intro { display: flex; justify-content: space-between; align-items: end; gap: var(--s6); animation: enter 900ms var(--ease-out) 650ms backwards; }
+.intro p { max-width: 34em; }
+.intro .statement { max-width: 17em; margin-bottom: var(--s4); font-size: var(--t-statement); font-weight: 500; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+@keyframes enter { from { opacity: 0; transform: translateY(1.5rem); } }
 @media (max-width: 960px) { .intro { display: grid; align-items: start; } }
+@media (prefers-reduced-motion: reduce) { .intro { animation: none; } }

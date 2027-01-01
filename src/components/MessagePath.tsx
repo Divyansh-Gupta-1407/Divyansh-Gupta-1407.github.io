@@ -1,4 +1,5 @@
 import { Dot, Drawing, Label, Line } from "./Diagram.tsx";
+import { order } from "../useReveal.ts";
 import styles from "./MessagePath.module.css";
 import { useWidth } from "./useWidth.ts";
 
@@ -38,7 +39,7 @@ function Path({ width, className }: { width: number; className?: string }) {
         // Labels sit on the emptier side of the arrow.
         const left = Math.max(from, to) > 2;
         return (
-          <g key={text}>
+          <g key={text} className={styles.message} style={order(i)}>
             <Line from={[x(from), y]} to={[x(to), y + 14]} color={color} />
             <Dot at={[x(to), y + 14]} color={color} />
             <Label x={left ? Math.min(x(from), x(to)) - 10 : Math.max(x(from), x(to)) + 12} y={y + 12} tone={last ? "committed" : "muted"} anchor={left ? "end" : "start"}>{(narrow && short) || text}</Label>
@@ -52,7 +53,7 @@ function Path({ width, className }: { width: number; className?: string }) {
 export function MessagePath() {
   const [ref, width] = useWidth<HTMLDivElement>();
   return (
-    <div ref={ref}>
+    <div ref={ref} className={styles.path} data-reveal="">
       {width === null ? <><Path width={680} className={styles.wide} /><Path width={340} className={styles.narrow} /></> : <Path width={width} />}
     </div>
   );
